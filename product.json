@@ -1,0 +1,53 @@
+{
+  "name": "ReviewKit",
+  "shortName": "ReviewKit",
+  "tagline": "Review digest and reply drafts",
+  "description": "Import reviews (CSV file or pasted text, local) and generate a trend summary plus per-review reply drafts in your chosen tone with your own Gemini key. Save drafts and export CSV. No servers, no accounts, no telemetry.",
+  "theme": "#e11d48",
+  "category": "Productivity",
+  "price": "19",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "doc",
+  "free": { "text": "Manual reviews (up to 10/month) + AI summaries and replies (up to 20/month)", "aiLimit": "up to 20 AI generations per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$19 once" },
+  "features": [
+    "Import reviews from a CSV file or paste them in (local, no API)",
+    "Per-review reply drafts in Professional, Friendly or Apologetic tone",
+    "Trend summary: sentiment, topic distribution, highlights, weaknesses",
+    "Save drafts to the review and export CSV",
+    "Local IndexedDB history — your reviews never leave your device",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
+    { "label": "Import", "value": "CSV file or pasted text; no platform API" },
+    { "label": "Price", "value": "$19 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "ReviewKit vs review SaaS",
+    "headers": ["ReviewKit", "Review SaaS"],
+    "rows": [
+      ["$19 once", "$30–100+/month (typical subscription)"],
+      ["File/paste import, local", "Live platform API + OAuth"],
+      ["No account needed", "Per-user cloud account required"]
+    ]
+  },
+  "faq": [
+    { "q": "Does it connect to review platforms?", "a": "No. v1 imports from a CSV file or pasted text. We do not connect to Google/Yelp/Shopify APIs or OAuth." },
+    { "q": "Where are my reviews stored?", "a": "On your device in IndexedDB. Nothing is uploaded and your reviews never leave your device." },
+    { "q": "Does it use AI?", "a": "Yes — summaries and reply drafts with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
+    { "q": "What does Pro cost?", "a": "$19 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + local review import (zero compliance) + BYOK summaries and reply drafts.",
+  "keywords": ["review", "reviews", "feedback", "reputation", "reply", "summary", "google", "yelp", "shopify", "ai", "local", "privacy"],
+  "jsonldType": "SoftwareApplication",
+  "social": "ReviewKit: review digest and reply drafts, $19 once, zero upload.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": [
+    { "name": "Reply templates (Notion)", "url": "", "note": "link added at release" },
+    { "name": "HelpKit (FAQ knowledge base)", "url": "", "note": "link added at release" }
+  ]
+}
