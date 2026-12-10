@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Import reviews (CSV file or pasted text, local) and generate a trend summary plus per-review reply drafts in your chosen tone with your own Gemini key. Save drafts and export CSV. No servers, no accounts, no telemetry." />
-  <title>ReviewKit — Review digest and reply drafts</title>
+  <meta name="description" content="Import reviews from a CSV file or pasted text (no API, zero compliance) and generate a trend summary plus per-review reply drafts in your chosen tone with your own Gemini key. Export CSV/Markdown. No servers, no accounts, no telemetry." />
+  <title>ReviewKit — Local review digest & reply drafts</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icons/icon-192.svg" />
   <link rel="apple-touch-icon" href="icons/icon-192.svg" />
@@ -18,7 +18,7 @@
       <img src="icons/icon-44.svg" alt="" width="28" height="28" />
       <div>
         <h1>ReviewKit</h1>
-        <p class="tagline">Review digest and reply drafts</p>
+        <p class="tagline">Local review digest & reply drafts</p>
       </div>
     </div>
     <nav id="nav"></nav>
@@ -27,7 +27,7 @@
   <main id="module-mount"></main>
 
   <footer>
-    <p class="muted">ReviewKit — Review digest and reply drafts. All data stays on your device.</p>
+    <p class="muted">ReviewKit — Local review digest & reply drafts. All data stays on your device.</p>
   </footer>
 
   <script>window.PRODUCT_CONFIG = {
@@ -85,12 +85,14 @@
   },
   "ai": {
     "prompt": "You are a JSON-returning assistant. Follow the instruction and respond with JSON only.",
-    "required": ["sentiment"],
-    "mock": null
+    "required": ["reply"],
+    "mock": {
+      "reply": "Thank you for your review. We are glad you enjoyed it and we look forward to serving you again."
+    }
   },
   "about": {
     "name": "ReviewKit",
-    "body": "<p>ReviewKit is a local review digest and reply-draft tool for small businesses. Import reviews from a CSV file or paste them in (no platform connection), pick a review and tone, and generate a reply draft or a trend summary (sentiment, topic distribution, highlights, weaknesses) with AI (your own key). Save drafts, then paste them into your platform. No servers, no accounts, no telemetry — your reviews stay on your device.</p><h3>AI</h3><p>Summaries and reply drafts use a bring-your-own-key model: requests go directly from your browser to Gemini. We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan allows up to 10 manual reviews and 20 AI generations per month (soft limit). Bulk file import of your own reviews is not limited — it is your data, local only.</p><h3>Scope</h3><p>v1 does not connect to any review platform (no API, no OAuth). File import never leaves your device.</p>"
+    "body": "<p>ReviewKit is a local review digest for small businesses and e-commerce sellers. Import your review export file (CSV) or paste text — no API, no OAuth — and generate a trend summary plus per-review reply drafts with AI (your own key). Save drafts, then export CSV and paste replies back into your platform. No servers, no accounts, no telemetry — your reviews stay on your device.</p><h3>AI</h3><p>Summaries and replies use a bring-your-own-key model: requests go directly from your browser to Gemini. We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan allows up to 10 manual review entries and 20 AI generations per month (soft limit). CSV/paste import of your own reviews is not limited. Pro removes the limits.</p><h3>Scope</h3><p>v1 does not connect to review platforms. You export your reviews, and you paste replies yourself.</p>"
   },
   "vendorFsrs": false
 };
