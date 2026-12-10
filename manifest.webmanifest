@@ -1,7 +1,7 @@
 {
   "name": "ReviewKit",
   "short_name": "ReviewKit",
-  "description": "Import reviews (CSV file or pasted text, local) and generate a trend summary plus per-review reply drafts in your chosen tone with your own Gemini key. Save drafts and export CSV. No servers, no accounts, no telemetry.",
+  "description": "Import reviews from a CSV file or pasted text (no API, zero compliance) and generate a trend summary plus per-review reply drafts in your chosen tone with your own Gemini key. Export CSV/Markdown. No servers, no accounts, no telemetry.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f7f8fb",
