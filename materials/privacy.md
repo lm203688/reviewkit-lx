@@ -5,14 +5,14 @@ Effective date: 2026-12-10.
 ## Data on your device
 All data you enter is stored locally on your device (IndexedDB). We do not run servers, do not create accounts, and do not collect telemetry. All data you enter stays on your device and is never uploaded.
 
-## Import
-File and pasted-text import is fully local: we do not connect to any review platform (no API, no OAuth). Imported reviews never leave your device.
-
 ## AI features
 AI features (when enabled) use a bring-your-own-key model: requests go directly from your browser to the provider you configure. We are not in the middle, we do not store your data, and we cannot access it. Your key is held only in memory for the session and is never sent to our servers.
 
+## Import
+Reviews are imported locally from your own CSV file or pasted text. We do not connect to review platforms or their APIs.
+
 ## Export
-Exported files (CSV) leave your device only when you choose to download or share them.
+Exported files (CSV/Markdown) leave your device only when you choose to download or share them.
 
 ## Changes
 If this policy changes, the updated version is published with the app.
