@@ -185,7 +185,7 @@ export function makeReview(config, ctx) {
         '<h3>Import reviews (local, no API)</h3>' +
         '<label><span>CSV file or pasted text (columns: author, source, rating, text)</span><textarea data-x="paste" rows="5" placeholder="Jordan Lee,Google,5,Great service and fast support&#10;Sam Ortiz,Yelp,2,Order arrived late"></textarea></label>' +
         '<div class="row"><input data-x="file" type="file" accept=".csv,text/csv,text/plain" /><button class="ghost" data-x="import">Import</button></div>' +
-        '<p class="muted small" data-x="status">Import exports from Google/Yelp/Shopify or paste text. File import never leaves your device — we do not connect to review platforms.</p>' +
+        '<p class="muted small" data-x="status">Import exports from Google/Yelp/Shopify or paste text. Imported files stay on your device; we do not connect to review platforms. When you use AI, only the current review set goes from your browser to your provider.</p>' +
       '</div>' +
       '<div class="panel narrow add-form">' +
         '<h3>Add review manually</h3>' +
