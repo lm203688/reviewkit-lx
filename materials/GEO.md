@@ -7,7 +7,7 @@
   "name": "ReviewKit",
   "applicationCategory": "Productivity",
   "operatingSystem": "Any",
-  "description": "Review digest and reply drafts. Import reviews (local, no API), generate a trend summary and per-review reply drafts with your own Gemini key, save drafts and export CSV. No servers, no accounts, no telemetry.",
+  "description": "Local review digest & reply drafts. Import reviews from a CSV file or pasted text (no API), generate a trend summary and reply drafts with your own Gemini key, export CSV/Markdown. No servers, no accounts, no telemetry.",
   "offers": {
     "@type": "Offer",
     "price": "19",
@@ -22,11 +22,11 @@
 ```
 
 ## Social share
-ReviewKit: review digest and reply drafts, $19 once, zero upload.
+ReviewKit: local review digest & reply drafts, $19 once, local-first.
 
 ## Differentiator
-One-time price + local review import (zero compliance) + BYOK summaries and reply drafts.
+One-time price + file-import reviews (zero compliance) + BYOK summaries and replies.
 
 ## Cross links
-- Reply templates (Notion) — link added at release
-- HelpKit (FAQ knowledge base) — link added at release
+- Reply script template (Notion) — link added at release
+- HelpKit (FAQ / knowledge base) — link added at release
